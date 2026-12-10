@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'co.com.jantov.player'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "co.com.jantov.player"
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+}

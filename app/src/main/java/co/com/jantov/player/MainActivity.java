@@ -20,7 +20,7 @@ import java.util.List;
 
 public class MainActivity extends Activity {
 
-    private static final String PLAYLIST_URL = "https://githubusercontent.com";
+    private static final String PLAYLIST_URL = "https://raw.githubusercontent.com/carmenpaolaguerrayepez-oss/jantov-tv/main/playlist.json";
     private VideoView videoView;
     private File carpetaLocal;
     private List<File> archivosLocales = new ArrayList<>();

@@ -1,7 +1,21 @@
-buildscript {
-    repositories { google(); mavenCentral() }
-    dependencies { classpath 'com.android.tools.build:gradle:7.4.2' }
+plugins {
+    id 'com.android.application'
 }
-allprojects {
-    repositories { google(); mavenCentral() }
+
+android {
+    namespace 'co.com.jantov.player'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "co.com.jantov.player"
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
 }
